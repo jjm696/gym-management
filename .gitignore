@@ -1,0 +1,38 @@
+# Dependencies and build outputs
+frontend/node_modules/
+frontend/dist/
+backend/target/
+
+# Runtime uploads and logs
+backend/uploads/
+logs/
+*.log
+
+# IDE and local workspace files
+.idea/
+backend/.idea/
+.vscode/
+.codex/
+
+# Backups, temporary files, generated thesis materials
+backups/
+backend/backups/
+docs/
+paper_rewriting_output/
+答辩资料汇总_20260529/
+tmp-*.docx
+tmp-*.pdf
+tmp-*.txt
+extracted_gym_paper.txt
+tmp_extracted_foreign_paper.txt
+*.bak
+*.bak.*
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# Local environment overrides
+.env
+.env.*
+application-local.yml
