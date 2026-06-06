@@ -1,18 +1,19 @@
-# Dependencies and build outputs
+﻿# Dependencies and build outputs
 frontend/node_modules/
 frontend/dist/
 backend/target/
 
 # Runtime uploads and logs
 backend/uploads/
+uploads/
 logs/
 *.log
 
 # IDE and local workspace files
 .idea/
-backend/.idea/
 .vscode/
 .codex/
+*.iml
 
 # Backups, temporary files, generated thesis materials
 backups/
@@ -23,6 +24,7 @@ paper_rewriting_output/
 tmp-*.docx
 tmp-*.pdf
 tmp-*.txt
+tmp_*.txt
 extracted_gym_paper.txt
 tmp_extracted_foreign_paper.txt
 *.bak
@@ -36,3 +38,4 @@ Thumbs.db
 .env
 .env.*
 application-local.yml
+
